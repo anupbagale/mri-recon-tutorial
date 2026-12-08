@@ -1,6 +1,6 @@
 # MRI Reconstruction from k-space to Deep Learning
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23695724.svg)](https://doi.org/10.5281/zenodo.23695724)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23695724-blue.svg)](https://doi.org/10.5281/zenodo.23695724)
 
 A hands-on, open learning module that teaches how MRI images are reconstructed: from the Fourier transform and k-space, through undersampling and compressed sensing, to deep learning reconstruction, its pitfalls, and real scanner data.
 
@@ -49,6 +49,10 @@ jupyter notebook
 
 Notebooks 1–5 use simulated phantoms only. Notebook 6 downloads real k-space data from the M4Raw dataset ([Lyu et al., 2023](https://doi.org/10.1038/s41597-023-02181-4)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and hosted at [huggingface.co/datasets/mylyu/M4Raw_brain](https://huggingface.co/datasets/mylyu/M4Raw_brain). No data is stored in this repository.
 
+## Related project
+
+[lowfield-mrf](https://github.com/anupbagale/lowfield-mrf) is my companion project on the acquisition side. It designs MR fingerprinting sequences for low-field (50 mT) MRI: it optimizes the flip-angle train with the Cramér–Rao bound and exports it as a Pulseq file that a scanner can run. This tutorial explains how images are reconstructed from k-space; lowfield-mrf designs the sequence that acquires it.
+
 ## Contributing and support
 
 Questions, problem reports and improvements are welcome. Please open an [issue](https://github.com/anupbagale/mri-recon-tutorial/issues) or see [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -68,4 +72,4 @@ The same information is in [CITATION.cff](CITATION.cff) and the "Cite this repos
 
 ## Author
 
-Anup Bagale, Independent Researcher, Nepal
+Anup Bagale, Independent Researcher, Nepal · ORCID [0009-0001-8261-7113](https://orcid.org/0009-0001-8261-7113)
